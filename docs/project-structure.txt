@@ -1,0 +1,34 @@
+contest-guard/
+├── cmd/
+│   └── contest-guard/
+│       └── main.go                  # CLI entrypoint, admin privilege check, root command setup
+├── internal/
+│   ├── cli/
+│   │   ├── root.go                  # Root CLI flags and help output
+│   │   ├── lock.go                  # `contest-guard lock` command handler & flag validation
+│   │   ├── unlock.go                # `contest-guard unlock` command handler
+│   │   └── status.go                # `contest-guard status` command handler
+│   ├── config/
+│   │   └── profiles.go              # `profiles.json` parser and domain list validation
+│   ├── firewall/
+│   │   ├── manager.go               # Firewall rule orchestration (strict vs. blocklist)
+│   │   └── windows_netsh.go         # Windows Defender Firewall rule creation/deletion (`contest_guard_rule_*`)
+│   ├── dns/
+│   │   ├── resolver.go              # Domain-to-IPv4/IPv6 resolution before locking
+│   │   └── hosts.go                 # Atomic backup/restore of Windows `hosts` file & `ipconfig /flushdns`
+│   ├── scheduler/
+│   │   └── task_scheduler.go        # Windows Task Scheduler registration (`contest-guard-auto-unlock`)
+│   └── state/
+│       └── lockfile.go              # Tracks active lock metadata in `%ProgramData%\contest-guard\state.json`
+├── configs/
+│   └── profiles.example.json        # Sample configuration presets (codeforces, no-ai, icpc)
+├── docs/
+│   ├── project_vision.md            # Problem statement, FRs, NFRs, and architecture
+│   └── project-structure.txt        # Repository layout overview
+├── scripts/
+│   └── build.ps1                    # Helper script to build `contest-guard.exe` for Windows
+├── .gitignore
+├── go.mod
+├── go.sum
+├── LICENSE
+└── README.md

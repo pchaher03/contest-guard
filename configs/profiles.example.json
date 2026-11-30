@@ -1,0 +1,32 @@
+{
+  "profiles": {
+    "codeforces": {
+      "mode": "strict",
+      "allow_domains": [
+        "codeforces.com",
+        "espresso.codeforces.com",
+        "codeforces.org"
+      ]
+    },
+    "icpc": {
+      "mode": "strict",
+      "allow_domains": [
+        "codeforces.com",
+        "vjudge.net"
+      ]
+    },
+    "no-ai": {
+      "mode": "blocklist",
+      "block_domains": [
+        "chatgpt.com",
+        "openai.com",
+        "claude.ai",
+        "gemini.google.com",
+        "copilot.microsoft.com",
+        "perplexity.ai",
+        "stackoverflow.com",
+        "geeksforgeeks.org"
+      ]
+    }
+  }
+}
