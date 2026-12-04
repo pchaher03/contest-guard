@@ -16,6 +16,13 @@ Built as a practical, zero-OS-install alternative to custom contest Linux distri
 
 ---
 
+## Documentation
+
+- **[Installation Guide](docs/installation_guide.md):** Step-by-step lab PC setup: download the binary, add it to `PATH`, and run the pre-contest check.
+- **[User Guide](docs/user_guide.md):** For professors and proctors: locking, checking status, and unlocking machines during a contest.
+
+---
+
 ## Requirements
 
 - **OS:** Windows 10 or Windows 11
@@ -24,6 +31,8 @@ Built as a practical, zero-OS-install alternative to custom contest Linux distri
 ---
 
 ## Installation
+
+> For the full step-by-step lab setup, see the **[Installation Guide](docs/installation_guide.md)**.
 
 ### Option 1: Download Binary
 
@@ -41,7 +50,7 @@ go build -o contest-guard.exe ./cmd/contest-guard
 
 ## Usage
 
-> **Note:** Open PowerShell or Command Prompt as Administrator.
+> **Note:** Open PowerShell or Command Prompt as Administrator. For proctor-oriented instructions and lab notes, see the **[User Guide](docs/user_guide.md)**.
 
 ### 1. Start a Contest Lock (Strict Mode, Recommended)
 
